@@ -1,1 +1,1 @@
-This project shares the [governance rules](https://github.com/Samsung/cordova-plugin-toast/wiki/Community) with project [cordova-plugin-toast](https://github.com/Samsung/cordova-plugin-toast) which is associated project with this project.
+This project shares the [governance rules](https://github.com/Samsung/cordova-plugin-toast/wiki/Community) with [cordova-plugin-toast](https://github.com/Samsung/cordova-plugin-toast) which is associated project with this project.
